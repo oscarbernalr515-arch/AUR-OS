@@ -1,4 +1,4 @@
-﻿import { Activity, Bell, ChartNoAxesCombined, ChevronDown, CircleHelp, FlaskConical, LayoutDashboard, LockKeyhole, Settings, ShieldCheck, BrainCircuit } from "lucide-react";
+import { Activity, Bell, ChartNoAxesCombined, ChevronDown, CircleHelp, FlaskConical, LayoutDashboard, LockKeyhole, Settings, ShieldCheck, BrainCircuit } from "lucide-react";
 
 const sections = [
   { label: "Gráficos", icon: ChartNoAxesCombined },
